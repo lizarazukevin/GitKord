@@ -23,7 +23,7 @@ tower-http = { version = "0.7", features = ["cors"] }
 serenity = { version = "0.12", features = ["client", "gateway", "model", "cache", "http"] }
 
 # GitHub REST API client
-octocrab = "0.54"
+octocrab = "0.55"
 
 # Encoding secrets (e.g. GitHub Device Flow)
 secrecy = "0.10"
